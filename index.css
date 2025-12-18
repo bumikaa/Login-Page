@@ -1,0 +1,143 @@
+html, body{
+    margin: 0;
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10pt;
+ }
+ :focus{
+    outline: none;
+ }
+ section{
+    height: 100%;
+    overflow: auto;
+    background: linear-gradient(90deg, seagreen, cyan);
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+ }
+ section.leftPanel{
+    width: 400px;
+    /*margin-left: 50px;*/
+ }
+section .rightPanel{
+    background-color: beige;
+    color: black;
+    width: 350px;
+    height: 350px;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+   /* margin-right: 100px;*/
+ }
+ section .rightPanel h2{
+    font-size: 14pt;
+ }
+ section .leftPanel h1{
+    font-size: 14pt;
+ }
+ section .leftPanel p{
+    font-size: 12pt;
+ }
+ section .rightPanel .caption{
+    margin-top: 10px;
+ }
+ section .rightPanel input{
+    height: 35px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-top: 4px;
+ }
+ section .rightPanel .fpassword{
+    margin-top: 5px;
+    text-align: right;
+ }
+ section .rightPanel .fpassword span,
+ section .rightPanel .signup span{
+    color: dodgerblue;
+    cursor: pointer;
+ }
+ section .rightPnael .fpassword span:hover,
+ section .rightPanel .signup span:hover{
+    color: blue;
+ }
+ section .rightPanel button{
+    height: 40px;
+    border: none;
+    border-radius: 4px;
+    background: dodgerblue;
+    cursor: pointer;
+    color: white;
+    margin-top: 10px;
+}
+section .rightPanel button:hover{
+    background: blue;
+}
+section .rightPanel .signup{
+    margin-top: 30px;
+}
+.popup{
+   background: rgb(0, 0, 0, 0.7);
+   height: 100%;
+   width: 100%;
+   color:white;
+   position: fixed;
+   top:0;
+   left: 0;
+   display: none;
+
+}
+  
+.popup .panel{
+   width: 350px;
+   height: 450px;
+   background: white;
+   color: black;
+   border-radius: 10px;
+   padding: 20px;
+   animation: fadeIn 1s ease;
+}
+.popup.show{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.popup .panel .close{
+   float: right;
+   border:none;
+   background: transparent;
+   cursor: pointer;
+}
+@keyframes fadeIn{
+   from{opacity: 0;}
+   to{opacity: 1;}
+}
+.popup .panel .input-group{
+   width: 100%;
+   margin-top: 18px;
+   display: flex;
+   flex-direction: column;
+}
+.popup .panel .input-group legend{
+    margin-top: 10px;
+    margin-bottom: 3px;
+}
+
+.popup .panel .input-group input{
+   height: 35px;
+   border-radius: 4px;
+   border: 1px solid #ccc;
+}
+.popup .panel .input-group button{
+   border: none;
+   background: dodgerblue;
+   color: white;
+   border-radius: 8px;
+   height: 35px;
+   margin-top: 15px;
+}
+.popup .panel .input-group button:hover{
+   cursor: pointer;
+   background: blue;
+}
